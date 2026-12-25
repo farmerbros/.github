@@ -1,2 +1,2 @@
-# .github
+# farmerbros
 Collaboration between brothers.
